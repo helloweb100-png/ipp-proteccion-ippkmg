@@ -6,7 +6,7 @@
    ========================================================== */
 
 // Única fuente del número de WhatsApp (formato internacional sin "+")
-const WHATSAPP_NUMBER = "528348523448";
+const WHATSAPP_NUMBER = "528686016572";
 
 (function () {
   "use strict";
